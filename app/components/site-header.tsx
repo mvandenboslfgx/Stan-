@@ -10,7 +10,7 @@ export default function Header() {
   const links = [
     { href: "/", label: "Home" },
     { href: "/diensten", label: "Diensten" },
-    { href: "/fotos", label: "Foto's" },
+    { href: "/projecten", label: "Projecten" },
     { href: "/contact", label: "Contact" },
     { href: "/legal/terms", label: "Voorwaarden" },
   ];

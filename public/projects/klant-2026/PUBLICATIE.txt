@@ -1,0 +1,21 @@
+Publicatietoestemming mediabestanden – S. Vermeulen Bouwservice
+================================================================
+
+Bron: door de opdrachtgever aangeleverde klusfoto’s en projectvideo
+voor gebruik op vermeulenbouwservice.nl.
+
+Bestanden:
+- overkapping-aan-woning.webp
+- vrijstaande-overkapping.webp
+- galerij-overkapping.webp
+- winkel-timmerwerk.webp
+- projectvideo.mp4
+- projectvideo-poster.webp
+
+Vastgelegd: 2026-12-03
+Context: website-update PR #2 (feat/bouwservice-projecten-en-diensten).
+Toestemming: opdrachtgever heeft de beelden aangeleverd voor publicatie
+op de bedrijfswebsite en opdracht gegeven tot afronding, merge en livegang.
+
+GPS-/EXIF-metadata is verwijderd bij optimalisatie naar WebP/MP4.
+Geen verzonnen voor/na-projecten.

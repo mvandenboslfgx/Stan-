@@ -17,8 +17,8 @@ export default function Home() {
         <div className="absolute inset-0 bg-gradient-to-r from-[#030b1a]/95 via-[#030b1a]/78 to-[#030b1a]/40" />
         <div className="container relative">
           <div className="max-w-3xl animate-fade-up">
-            <p className="mb-4 text-sm font-semibold tracking-[0.2em] text-[#b8cdf0]">
-              S. VERMEULEN BOUWSERVICE · HEINENOORD
+            <p className="mb-5 inline-flex max-w-full items-center rounded-full bg-[#0a1c38]/95 px-3 py-1.5 text-center text-[0.62rem] font-semibold uppercase leading-snug tracking-[0.14em] text-white shadow-sm ring-1 ring-[#1a3c73] sm:px-4 sm:py-2 sm:text-xs sm:tracking-[0.22em]">
+              Bouwservice Heinenoord | Zuid-Holland
             </p>
             <h1 className="mb-6 text-4xl font-bold leading-tight md:text-6xl">
               Verbouwingen en timmerwerk op maat

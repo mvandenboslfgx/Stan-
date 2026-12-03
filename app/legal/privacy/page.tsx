@@ -11,7 +11,9 @@ export default function PrivacyPage() {
       <h1 className="mb-4 text-4xl font-bold md:text-5xl">Privacyverklaring</h1>
       <p className="mb-8 text-[#b8cdf0]">
         S. Vermeulen Bouwservice verwerkt persoonsgegevens conform de AVG en
-        uitsluitend voor communicatie en projectuitvoering.
+        uitsluitend voor communicatie en projectuitvoering. Contact via WhatsApp
+        of e-mail verloopt buiten deze website; er worden geen contactformulier-
+        gegevens op deze server opgeslagen.
       </p>
 
       <div className="space-y-6">

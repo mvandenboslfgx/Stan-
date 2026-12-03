@@ -7,15 +7,51 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://vermeulenbouwservice.nl"),
-  title: "Verbouwingen en timmerwerk op maat | S. Vermeulen Bouwservice",
-  description: "Ik verzorg verbouwingen, timmerwerk, Douglas overkappingen, schuttingen, vlonders en vloeren vanuit Heinenoord in Zuid-Holland en omgeving.",
+  title: {
+    default: "Verbouwingen en timmerwerk op maat | S. Vermeulen Bouwservice",
+    template: "%s | S. Vermeulen Bouwservice",
+  },
+  description:
+    "Ik verzorg verbouwingen, timmerwerk, Douglas overkappingen, schuttingen, vlonders en vloeren vanuit Heinenoord in Zuid-Holland en omgeving.",
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
     title: "Verbouwingen en timmerwerk op maat | S. Vermeulen Bouwservice",
-    description: "Van renovatie tot Douglas overkapping. Ik werk vanuit Heinenoord in Zuid-Holland en omgeving.",
+    description:
+      "Van renovatie tot Douglas overkapping. Ik werk vanuit Heinenoord in Zuid-Holland en omgeving.",
     locale: "nl_NL",
     type: "website",
-    images: [{ url: "/projects/klant-2026/overkapping-aan-woning.webp", alt: "Houten overkapping in aanbouw" }],
+    url: "https://vermeulenbouwservice.nl",
+    images: [
+      {
+        url: "/projects/klant-2026/overkapping-aan-woning.webp",
+        alt: "Houten overkapping in aanbouw",
+      },
+    ],
   },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  name: "S. Vermeulen Bouwservice",
+  url: "https://vermeulenbouwservice.nl",
+  telephone: "+31612812600",
+  email: "info@vermeulenbouwservice.nl",
+  image: "https://vermeulenbouwservice.nl/logo.png",
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Heinenoord",
+    addressRegion: "Zuid-Holland",
+    addressCountry: "NL",
+  },
+  areaServed: ["Heinenoord", "Zuid-Holland"],
+  sameAs: ["https://wa.me/31612812600"],
 };
 
 export default function RootLayout({
@@ -24,13 +60,23 @@ export default function RootLayout({
   return (
     <html lang="nl">
       <body className="bg-[#030b1a] text-[#dce8fb] antialiased">
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-black"
+        >
+          Ga naar inhoud
+        </a>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
         <SiteHeader />
-        {children}
+        <div id="main-content">{children}</div>
         <a
           href={whatsapp}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Stuur een WhatsApp-bericht"
+          aria-label="Stuur een WhatsApp-bericht naar 06-12812600"
           className="fixed bottom-4 right-4 z-50 rounded-full bg-[#15803d] px-5 py-3 text-sm font-bold text-white shadow-lg transition hover:bg-[#166534] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:bottom-5 sm:right-5"
         >
           WhatsApp
@@ -47,6 +93,17 @@ export default function RootLayout({
             <p className="font-medium text-[#dce8fb]">S. Vermeulen Bouwservice</p>
             <p>Heinenoord · Zuid-Holland en omgeving</p>
             <p>KvK 94927898 · BTW NL005118783B12</p>
+            <p>
+              WhatsApp:{" "}
+              <a
+                href={whatsapp}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline underline-offset-2 transition hover:text-[#dce8fb]"
+              >
+                06-12812600
+              </a>
+            </p>
             <Link
               href="/legal/terms"
               className="underline underline-offset-2 transition hover:text-[#dce8fb]"

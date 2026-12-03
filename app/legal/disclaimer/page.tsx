@@ -10,7 +10,7 @@ export default function DisclaimerPage() {
     <main className="mx-auto max-w-5xl px-6 py-16 md:py-24">
       <h1 className="mb-4 text-4xl font-bold md:text-5xl">Disclaimer</h1>
       <p className="mb-8 text-[#b8cdf0]">
-        De inhoud van deze website is informatief en bedoeld voor zakelijke
+        De inhoud van deze website is informatief en bedoeld voor
         oriëntatie op diensten van S. Vermeulen Bouwservice.
       </p>
 

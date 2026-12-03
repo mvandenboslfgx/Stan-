@@ -1,41 +1,5 @@
-import type { Metadata } from "next";
-import Link from "next/link";
-
-export const metadata: Metadata = {
-  title: "Douglas houtbouw | S. Vermeulen Bouwservice",
-  description:
-    "Specialist in douglas houtbouw: overkappingen, schuttingen, buitenverblijven en maatwerk houtconstructies.",
-};
+import { permanentRedirect } from "next/navigation";
 
 export default function SanitairPage() {
-  return (
-    <main className="mx-auto max-w-6xl px-6 py-16 md:py-32">
-      <h1 className="mb-6 text-4xl font-bold md:mb-8 md:text-6xl">
-        Douglas houtbouw
-      </h1>
-      <p className="max-w-3xl text-lg text-[#b8cdf0]">
-        Wij bouwen met duurzaam douglas hout en leveren strak afgewerkte
-        constructies voor buitenruimtes.
-      </p>
-
-      <section className="mt-10 animate-fade-up rounded-xl border border-[#1a3c73] bg-[#0a1c38] p-6 shadow-sm md:mt-12 md:p-10">
-        <h2 className="mb-6 text-3xl font-bold">Wat wij doen</h2>
-        <ul className="space-y-3 text-lg text-[#b8cdf0]">
-          <li>Overkappingen</li>
-          <li>Schuttingen</li>
-          <li>Buitenverblijven</li>
-          <li>Maatwerk houtconstructies</li>
-        </ul>
-      </section>
-
-      <div className="mt-10">
-        <Link
-          href="/contact"
-          className="rounded-lg bg-[#1a3c73] px-6 py-3 font-semibold text-[#dce8fb] transition hover:scale-105 hover:bg-[#224b8f]"
-        >
-          Offerte aanvragen
-        </Link>
-      </div>
-    </main>
-  );
+  permanentRedirect("/diensten#overkappingen");
 }

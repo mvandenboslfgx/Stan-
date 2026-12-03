@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Algemene voorwaarden | S. Vermeulen Bouwservice",
   description:
-    "Algemene voorwaarden voor projectmatige installatiediensten van S. Vermeulen Bouwservice.",
+    "Algemene voorwaarden voor bouw- en timmerwerkzaamheden van S. Vermeulen Bouwservice.",
 };
 
 const sections = [

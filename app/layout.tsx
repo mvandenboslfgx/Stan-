@@ -2,19 +2,19 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import SiteHeader from "./components/site-header";
+import { whatsapp } from "./bouwservice-content";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "S. Vermeulen Bouwservice | Montagebedrijf installatietechniek en houtbouw",
-  description:
-    "Montagebedrijf in de installatietechniek en specialist in douglas houtbouw. Strakke planning, duidelijke communicatie en vakwerk in uitvoering.",
-  keywords: ["Montagebedrijf", "Installatietechniek", "Douglas houtbouw", "Overkapping", "Schutting", "Buitenverblijf"],
+  metadataBase: new URL("https://vermeulenbouwservice.nl"),
+  title: "Verbouwingen en timmerwerk op maat | S. Vermeulen Bouwservice",
+  description: "Ik verzorg verbouwingen, timmerwerk, Douglas overkappingen, schuttingen, vlonders en vloeren vanuit Heinenoord in Zuid-Holland en omgeving.",
   openGraph: {
-    title: "S. Vermeulen Bouwservice | Montagebedrijf installatietechniek en houtbouw",
-    description:
-      "Montagebedrijf in de installatietechniek en specialist in douglas houtbouw. Strakke planning en technisch vakmanschap.",
+    title: "Verbouwingen en timmerwerk op maat | S. Vermeulen Bouwservice",
+    description: "Van renovatie tot Douglas overkapping. Ik werk vanuit Heinenoord in Zuid-Holland en omgeving.",
     locale: "nl_NL",
     type: "website",
+    images: [{ url: "/projects/klant-2026/overkapping-aan-woning.webp", alt: "Houten overkapping in aanbouw" }],
   },
 };
 
@@ -27,11 +27,11 @@ export default function RootLayout({
         <SiteHeader />
         {children}
         <a
-          href="https://wa.me/31612812600"
+          href={whatsapp}
           target="_blank"
-          rel="noreferrer"
+          rel="noopener noreferrer"
           aria-label="Stuur een WhatsApp-bericht"
-          className="fixed bottom-3 right-3 z-50 rounded-full bg-[#1a3c73] px-4 py-2 text-xs font-bold text-[#dce8fb] shadow-lg transition hover:scale-105 hover:bg-[#224b8f] sm:bottom-5 sm:right-5 sm:px-5 sm:py-3 sm:text-sm"
+          className="fixed bottom-4 right-4 z-50 rounded-full bg-[#15803d] px-5 py-3 text-sm font-bold text-white shadow-lg transition hover:bg-[#166534] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:bottom-5 sm:right-5"
         >
           WhatsApp
         </a>
@@ -45,7 +45,7 @@ export default function RootLayout({
               className="h-20 w-20 rounded object-cover"
             />
             <p className="font-medium text-[#dce8fb]">S. Vermeulen Bouwservice</p>
-            <p>Locatie: Heinenoord</p>
+            <p>Heinenoord · Zuid-Holland en omgeving</p>
             <p>KvK 94927898 · BTW NL005118783B12</p>
             <Link
               href="/legal/terms"
@@ -70,7 +70,7 @@ export default function RootLayout({
               <a
                 href="https://vdbdigital.nl"
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 className="underline underline-offset-2 transition hover:text-[#dce8fb]"
               >
                 VDB Digital
